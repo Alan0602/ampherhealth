@@ -82,5 +82,14 @@
     "description": "Cilostazol 50/100 mg — promotes wound healing after open surgery.",
     "longDescription": "CILOFOL contains Cilostazol 50/100 mg, a phosphodiesterase-III inhibitor that promotes wound healing through enhanced microcirculation and improved tissue perfusion. The post-operative use of Cilostazol helps promote wound healing after open surgery. In patients with Diabetic foot ulcer in comparison to aspirin, wound healing was faster in the cilostazol group and the complete response to treatment was higher, with a better improvement in PAD symptoms compared to the aspirin group.",
     "image2": "/cilofol.jpeg"
+  },
+  {
+    "id": "product-11",
+    "category": "Women's Health",
+    "name": "Olirose-1000E",
+    "description": "Evening Primrose Oil 1000mg & Natural Vitamin E 150mg softgel capsules for superior relief from symptoms of FBD.",
+    "longDescription": "Olirose-1000E combines Evening Primrose Oil 1000mg with Natural Vitamin E 150mg in premium softgel capsules designed to improve the quality of life in Fibrocystic Breast Disease (FBD). The combination of Evening Primrose Oil and Vitamin E was found to be superior to NSAIDs, Evening Primrose Oil (alone), Danazol, Tamoxifen and Progesterone in reducing symptoms of FBD (Vol: 13, Issue 11, Nov. 2024, International Journal of Scientific Research). It significantly reduces mastalgia (breast pain) and nodularity, ensuring quality of life in FBD.",
+    "longDescriptionIndications": "Fibrocystic Breast Disease, Mastalgia, Breast Nodularity",
+    "image2": "/olirose.jpeg"
   }
 ]
