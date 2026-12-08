@@ -91,5 +91,22 @@
     "longDescription": "Olirose-1000E combines Evening Primrose Oil 1000mg with Natural Vitamin E 150mg in premium softgel capsules designed to improve the quality of life in Fibrocystic Breast Disease (FBD). The combination of Evening Primrose Oil and Vitamin E was found to be superior to NSAIDs, Evening Primrose Oil (alone), Danazol, Tamoxifen and Progesterone in reducing symptoms of FBD (Vol: 13, Issue 11, Nov. 2024, International Journal of Scientific Research). It significantly reduces mastalgia (breast pain) and nodularity, ensuring quality of life in FBD.",
     "longDescriptionIndications": "Fibrocystic Breast Disease, Mastalgia, Breast Nodularity",
     "image2": "/olirose.jpeg"
+  },
+  {
+    "id": "product-12",
+    "category": "SURGERY",
+    "name": "Calcium Dobesilate",
+    "description": "Calcium Dobesilate tablets for improving microcirculation and reducing capillary permeability.",
+    "longDescription": "Calcium Dobesilate is a vasoactive medicine used to improve microcirculation and reduce capillary permeability. It acts on small blood vessels to improve vascular function and support healthy venous circulation. It is used in the management of Chronic Venous Insufficiency (CVI), helping relieve symptoms such as leg heaviness, swelling, pain and cramps. It may also be used in selected cases of diabetic retinopathy to help manage retinal microvascular abnormalities, as well as in haemorrhoids and other microangiopathic conditions involving abnormal small-vessel circulation.",
+    "longDescriptionIndications": "Chronic Venous Insufficiency, Diabetic Retinopathy, Haemorrhoids, Microangiopathy",
+    "image2": "/calcium.jpeg"
+  },
+  {
+    "id": "product-13",
+    "category": "Orthopedic",
+    "name": "Sarcozpaz-8",
+    "description": "Thiocolchicoside capsules I.P. 8mg — a centrally acting muscle relaxant for the reduction of spasticity.",
+    "longDescription": "Sarcozpaz-8 contains Thiocolchicoside 8mg capsules I.P., a centrally acting muscle relaxant used to reduce muscle spasticity. It acts on GABA-A and strychnine-sensitive glycine receptors, helping reduce muscle spasms and stiffness. It exerts a myorelaxant effect through central regulatory mechanisms, providing relief from muscle spasm, stiffness and associated pain in musculoskeletal conditions.",
+    "image2": "/Sarcozpaz-8.jpeg"
   }
 ]
